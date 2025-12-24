@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeForge | Разработка чат-ботов и сайтов</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-spinner">
+            <div class="spinner-circle"></div>
+            <div class="spinner-text">CodeForge</div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i class="fas fa-code"></i></span>
+                    <span class="logo-text">Code<span class="logo-highlight">Forge</span></span>
+                </a>
+                
+                <div class="nav-menu">
+                    <a href="#services" class="nav-link">Услуги</a>
+                    <a href="#portfolio" class="nav-link">Портфолио</a>
+                    <a href="#process" class="nav-link">Этапы работы</a>
+                    <a href="#contact" class="nav-link">Контакты</a>
+                    <button class="btn-order-nav" onclick="openOrderModal()">Заказать проект</button>
+                </div>
+                
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Создаём</span>
+                    <span class="title-line"><span class="gradient-text">чат-ботов</span> и</span>
+                    <span class="title-line"><span class="gradient-text">сайты</span> под заказ</span>
+                </h1>
+                <p class="hero-subtitle">Профессиональная разработка цифровых решений для вашего бизнеса. Работаем на рынке более 3 лет.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="openOrderModal()">
+                        <i class="fas fa-rocket"></i> Заказать проект
+                    </button>
+                    <a href="#services" class="btn-secondary">
+                        <i class="fas fa-eye"></i> Наши услуги
+                    </a>
+                </div>
+            </div>
+            <div class="hero-illustration">
+                <div class="floating-elements">
+                    <div class="floating-element el1"><i class="fab fa-html5"></i></div>
+                    <div class="floating-element el2"><i class="fab fa-python"></i></div>
+                    <div class="floating-element el3"><i class="fas fa-robot"></i></div>
+                    <div class="floating-element el4"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="floating-element el5"><i class="fas fa-palette"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title">📊 Наша экспертиза в цифровой разработке</h2>
+            
+            <div class="services-grid">
+                <!-- Веб-разработка -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title">🎯 ВЕБ-РАЗРАБОТКА</h3>
+                    <p class="service-subtitle">HTML/CSS/JavaScript</p>
+                    <ul class="service-list">
+                        <li>Корпоративные сайты и Landing Pages</li>
+                        <li>Интернет-магазины</li>
+                        <li>Веб-приложения</li>
+                        <li>Адаптивная верстка</li>
+                    </ul>
+                    <p class="service-desc">Работаем по вашему ТЗ или разрабатываем концепцию с нуля. Оптимизация под SEO, кроссбраузерная совместимость.</p>
+                </div>
+
+                <!-- Python разработка -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="service-title">💻 PYTHON РАЗРАБОТКА</h3>
+                    <p class="service-subtitle">Бэкенд и автоматизация</p>
+                    <ul class="service-list">
+                        <li>Автоматизация бизнес-процессов</li>
+                        <li>Парсеры данных</li>
+                        <li>API интеграции</li>
+                        <li>Системы аналитики</li>
+                    </ul>
+                    <p class="service-desc">Создаем надежные backend-решения, интегрируем с базами данных, обеспечиваем безопасность.</p>
+                </div>
+
+                <!-- Чат-боты -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="service-title">🤖 ЧАТ-БОТЫ</h3>
+                    <p class="service-subtitle">Telegram/мессенджеры</p>
+                    <ul class="service-list">
+                        <li>Боты для поддержки</li>
+                        <li>Боты для продаж</li>
+                        <li>Мультифункциональные боты</li>
+                        <li>Интеграция с CRM</li>
+                    </ul>
+                    <p class="service-desc">Полная автоматизация коммуникации, интеграция с платежными системами.</p>
+                </div>
+
+                <!-- Мобильные приложения -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">📱 МОБИЛЬНЫЕ ПРИЛОЖЕНИЯ</h3>
+                    <p class="service-subtitle">iOS/Android</p>
+                    <ul class="service-list">
+                        <li>iOS/Android приложения</li>
+                        <li>Кроссплатформенные решения</li>
+                        <li>MVP разработка</li>
+                    </ul>
+                    <p class="service-desc">Соблюдаем гайдлайны платформ, обеспечиваем плавную анимацию.</p>
+                </div>
+
+                <!-- UI/UX Дизайн -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title">🎨 UI/UX ДИЗАЙН</h3>
+                    <p class="service-subtitle">Дизайн и брендинг</p>
+                    <ul class="service-list">
+                        <li>Дизайн сайта</li>
+                        <li>Дизайн приложения</li>
+                        <li>Брендбук и айдентика</li>
+                        <li>Прототипирование</li>
+                    </ul>
+                    <p class="service-desc">Создаем интуитивные интерфейсы, разрабатываем уникальный визуальный стиль.</p>
+                </div>
+
+                <!-- Стоимость -->
+                <div class="service-card card-highlight">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3 class="service-title">💰 СТОИМОСТЬ ПРОЕКТА</h3>
+                    <p class="service-subtitle">Определяется индивидуально</p>
+                    <ul class="service-list">
+                        <li><strong>Сложностью</strong> проекта</li>
+                        <li><strong>Объемом</strong> работ</li>
+                        <li><strong>Срочностью</strong> выполнения</li>
+                    </ul>
+                    <p class="service-desc">Каждый проект - индивидуальное решение под задачи бизнеса. Более 50 успешных проектов за 3 года.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section process">
+        <div class="container">
+            <h2 class="section-title">🏢 Этапы работы</h2>
+            <p class="section-subtitle">Прозрачный процесс разработки от идеи до запуска</p>
+            
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>📋 КОНСУЛЬТАЦИЯ</h3>
+                        <ul>
+                            <li>Детальный анализ требований</li>
+                            <li>Формирование технического задания</li>
+                            <li>Оценка сроков и стоимости</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>🎨 ДИЗАЙН</h3>
+                        <ul>
+                            <li>Создание прототипов и wireframes</li>
+                            <li>Разработка визуальной концепции</li>
+                            <li>Согласование с клиентом</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>💻 РАЗРАБОТКА</h3>
+                        <ul>
+                            <li>Программирование функционала</li>
+                            <li>Регулярное тестирование</li>
+                            <li>Промежуточные демонстрации</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>🔄 СОГЛАСОВАНИЕ</h3>
+                        <ul>
+                            <li>Презентация готового продукта</li>
+                            <li>Внесение корректировок</li>
+                            <li>Финальное утверждение</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>🔧 ПОДДЕРЖКА</h3>
+                        <ul>
+                            <li>Гарантийное обслуживание</li>
+                            <li>Консультации и доработки</li>
+                            <li>Техническая поддержка</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="payment-info">
+                <h3>💳 СХЕМА ОПЛАТЫ</h3>
+                <div class="payment-steps">
+                    <div class="payment-step">
+                        <div class="payment-percent">30%</div>
+                        <div class="payment-desc">Предоплата</div>
+                    </div>
+                    <div class="payment-arrow">→</div>
+                    <div class="payment-step">
+                        <div class="payment-percent">40%</div>
+                        <div class="payment-desc">После этапа разработки</div>
+                    </div>
+                    <div class="payment-arrow">→</div>
+                    <div class="payment-step">
+                        <div class="payment-percent">30%</div>
+                        <div class="payment-desc">После сдачи проекта</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">📞 Свяжитесь с нами</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3>Telegram канал</h3>
+                            <p>Актуальные новости и кейсы</p>
+                            <a href="https://t.me/CodeForge_IT" target="_blank" class="contact-link">
+                                @CodeForge_IT <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-vk"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3>ВКонтакте</h3>
+                            <p>Сообщество и примеры работ</p>
+                            <a href="https://vk.ru/codeforge_it" target="_blank" class="contact-link">
+                                vk.ru/codeforge_it <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3>Email для связи</h3>
+                            <p>По вопросам сотрудничества</p>
+                            <a href="mailto:order@codeforge.ru" class="contact-link">
+                                order@codeforge.ru
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-cta">
+                    <h3>Готовы начать проект?</h3>
+                    <p>Оставьте заявку и мы свяжемся с вами в течение 24 часов</p>
+                    <button class="btn-primary btn-large" onclick="openOrderModal()">
+                        <i class="fas fa-paper-plane"></i> Оставить заявку
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon"><i class="fas fa-code"></i></span>
+                        <span class="logo-text">Code<span class="logo-highlight">Forge</span></span>
+                    </a>
+                    <p>Профессиональная разработка чат-ботов и сайтов под заказ. Работаем с 2021 года.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Услуги</h4>
+                        <a href="#services">Веб-разработка</a>
+                        <a href="#services">Чат-боты</a>
+                        <a href="#services">Python разработка</a>
+                        <a href="#services">UI/UX дизайн</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Компания</h4>
+                        <a href="#process">Этапы работы</a>
+                        <a href="#contact">Контакты</a>
+                        <a href="#" onclick="openOrderModal()">Заказать проект</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Соцсети</h4>
+                        <a href="https://t.me/CodeForge_IT" target="_blank">Telegram</a>
+                        <a href="https://vk.ru/codeforge_it" target="_blank">ВКонтакте</a>
+                        <a href="https://pinterest.com/codeforge" target="_blank">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 CodeForge. Все права защищены.</p>
+                <p>Разработка сайтов и чат-ботов под заказ</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🚀 Заказать проект</h2>
+                <button class="modal-close" onclick="closeOrderModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <form id="orderForm" class="order-form">
+                <div class="form-step active" id="step1">
+                    <h3>1. Выберите тип проекта</h3>
+                    <div class="project-type-selector">
+                        <div class="project-type" onclick="selectProjectType('chatbot')">
+                            <div class="type-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h4>Чат-бот</h4>
+                            <p>Telegram, ВК, Discord и другие мессенджеры</p>
+                        </div>
+                        <div class="project-type" onclick="selectProjectType('website')">
+                            <div class="type-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4>Сайт</h4>
+                            <p>Landing page, интернет-магазин, корпоративный сайт</p>
+                        </div>
+                        <div class="project-type" onclick="selectProjectType('other')">
+                            <div class="type-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>Другое</h4>
+                            <p>Мобильное приложение, дизайн, автоматизация</p>
+                        </div>
+                    </div>
+                    
+                    <input type="hidden" id="projectType" name="projectType" required>
+                    
+                    <div class="form-navigation">
+                        <button type="button" class="btn-next" onclick="nextStep()">Далее <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                
+                <div class="form-step" id="step2">
+                    <h3 id="step2Title">2. Детали проекта</h3>
+                    <div id="step2Content">
+                        <!-- Динамически меняется в зависимости от выбора -->
+                    </div>
+                    
+                    <div class="form-navigation">
+                        <button type="button" class="btn-prev" onclick="prevStep()"><i class="fas fa-arrow-left"></i> Назад</button>
+                        <button type="button" class="btn-next" onclick="nextStep()">Далее <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                
+                <div class="form-step" id="step3">
+                    <h3>3. Контактная информация</h3>
+                    
+                    <div class="form-group">
+                        <label for="contactMethod">Выберите способ связи:</label>
+                        <div class="contact-methods">
+                            <div class="contact-method" onclick="selectContactMethod('telegram')">
+                                <i class="fab fa-telegram"></i>
+                                <span>Telegram</span>
+                            </div>
+                            <div class="contact-method" onclick="selectContactMethod('email')">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email</span>
+                            </div>
+                            <div class="contact-method" onclick="selectContactMethod('phone')">
+                                <i class="fas fa-phone"></i>
+                                <span>Телефон</span>
+                            </div>
+                        </div>
+                        <input type="hidden" id="contactMethod" name="contactMethod" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div id="contactInputs">
+                            <!-- Динамически меняется в зависимости от выбора -->
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Опишите ваш проект подробнее:</label>
+                        <textarea id="description" name="description" rows="4" placeholder="Какие функции нужны? Есть ли примеры? Сроки? Бюджет?..." required></textarea>
+                    </div>
+                    
+                    <div class="form-navigation">
+                        <button type="button" class="btn-prev" onclick="prevStep()"><i class="fas fa-arrow-left"></i> Назад</button>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Отправить заявку
+                        </button>
+                    </div>
+                </div>
+            </form>
+            
+            <div class="form-success" id="successMessage" style="display: none;">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Заявка отправлена! 🎉</h3>
+                <p>Мы свяжемся с вами в течение 24 часов. Спасибо за выбор CodeForge!</p>
+                <button class="btn-primary" onclick="closeOrderModal()">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
